@@ -3,7 +3,7 @@
   <img alt="Clemens Huber, AI infrastructure and RAG engineer" src="assets/banner-light.svg" width="100%">
 </picture>
 
-I build individually programmed AI solutions for companies, from the first requirements workshop to a running system on their own hardware. Before that I was a full-stack web developer, which is why the prototypes come with tests, CI and deployment instead of a notebook.
+Most AI projects end as a demo that nobody measures or maintains. I build individually programmed AI solutions for companies, from the first requirements workshop to a system running on their own hardware, measured from day one. Before that I was a full-stack web developer, which is why the prototypes come with tests, CI and deployment instead of a notebook.
 
 **Available for AI prototype projects:** [huber-clemens@proton.me](mailto:huber-clemens@proton.me)
 
@@ -11,28 +11,35 @@ I build individually programmed AI solutions for companies, from the first requi
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/lifecycle-dark.svg">
-  <img alt="Five project steps for an individually programmed AI solution: requirements, planning, implementation, setup and rollout. Each step lists what I do and what the client receives, and a feedback arrow leads from rollout back to requirements for the next iteration." src="assets/lifecycle-light.svg" width="100%">
+  <img alt="Five project steps for an individually programmed AI solution: requirements, planning, implementation, setup and rollout. Each step lists what I do and the business value (Mehrwert) the client gets, and a feedback arrow leads from rollout back to requirements for the next iteration." src="assets/lifecycle-light.svg" width="100%">
 </picture>
 
-Five steps, each ending in a concrete deliverable. I support every step, whether as one project or individually. The `see` tags point to a repository where that kind of work is visible.
+Five steps, each ending in a concrete *Mehrwert* (business value). I support every step, whether as one project or individually.
 
-## What gets built
+## What a reliable AI system looks like
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/architecture-dark.svg">
-  <img alt="Reference architecture: sources are parsed, embedded and indexed; retrieval uses fusion and reranking; an agent generates a draft; a reflector accepts it, sends the query back to retrieval up to three times, or refuses; an evaluation stage scores answers and tunes ingestion and retrieval." src="assets/architecture-light.svg" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/system-dark.svg">
+  <img alt="A production AI system: prepared data, selection of permitted context, the AI model as the smallest block, an independent verification step, and a decision that answers, refuses or hands over to a human. Measurement and operation feed back into the data and the search." src="assets/system-light.svg" width="100%">
 </picture>
 
-Three mechanisms matter more than the model: a **reflector** that retries retrieval or refuses instead of guessing, an **evaluation loop** that tunes chunking, `k` and reranking against measured scores, and **access rules** applied at retrieval time. Each stage is tagged with the repository where I built it.
+The model is one block of many. What makes a system dependable is everything around it:
 
-| Stage | What it does | Repository |
-|---|---|---|
-| Evaluate | Retrieval and answer quality, hallucinations separated from retrieval misses | [rag-arena](https://github.com/Cl3mi/rag-arena) |
-| Retrieve, agents, reflector | Hybrid retrieval, role-based access, LangGraph agents | [agentic-rag-lab](https://github.com/Cl3mi/agentic-rag-lab) |
-| Serve | LiteLLM gateway, Ollama, one GPU server for ten isolated accounts | [rag-lab](https://github.com/Cl3mi/rag-lab) |
-| Ingest | Offline, eight-phase analysis of document collections | [huginn](https://github.com/Cl3mi/huginn) |
-| Vision | Local vision-language model with human review for engineering drawings | [sindri](https://github.com/Cl3mi/sindri) |
-| Deliver | CI, CodeQL, secret scanning, cloud delivery | [labyrinth](https://github.com/Cl3mi/labyrinth) |
+- **Measure before you scale.** Success criteria up front, a golden set of reference questions, and quality tracked from day one.
+- **Verify, don't trust.** An independent second check per claim; unsupported statements are corrected or refused.
+- **Refuse rather than guess.** The quality gate is set by the cost of a wrong answer against the cost of asking a human.
+- **Own the data.** Versions, validity and access rights are managed, and every data set has a named owner.
+
+### Reference implementations
+
+| Repository | Focus |
+|---|---|
+| [rag-arena](https://github.com/Cl3mi/rag-arena) | Measuring retrieval and answer quality across three pipelines |
+| [agentic-rag-lab](https://github.com/Cl3mi/agentic-rag-lab) | Source-backed answers with access control; refuses instead of guessing |
+| [rag-lab](https://github.com/Cl3mi/rag-lab) | Reproducible on-prem setup: one GPU server for ten isolated accounts |
+| [huginn](https://github.com/Cl3mi/huginn) | Offline analysis of document collections |
+| [sindri](https://github.com/Cl3mi/sindri) | Offline drawing analysis with a quality gate and human review |
+| [labyrinth](https://github.com/Cl3mi/labyrinth) | Tests, CI and security scanning in a team project |
 
 ## Research
 

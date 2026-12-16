@@ -1,94 +1,118 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 980 436" width="980" height="436" role="img" aria-label="Engagement lifecycle for an individually programmed AI solution: requirements, planning, implementation, setup and rollout. Each phase lists what I do and what the client receives. A feedback arrow leads from rollout back to requirements for the next iteration.">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 980 470" width="980" height="470" role="img" aria-label="Engagement lifecycle for an individually programmed AI solution: requirements, planning, implementation, setup and rollout. Each phase lists what I do and the business value (Mehrwert) the client gets. A feedback arrow leads from rollout back to requirements for the next iteration.">
 <defs>
 <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1 L10 5 L0 9 z" fill="#6e7681"/></marker>
 <marker id="h" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1 L10 5 L0 9 z" fill="#58a6ff"/></marker>
 </defs>
-<rect x="28" y="24" width="168" height="300" rx="10" fill="#151b23" stroke="#30363d" stroke-width="1.25"/>
+<rect x="28" y="24" width="168" height="338" rx="10" fill="#151b23" stroke="#30363d" stroke-width="1.25"/>
 <circle cx="54" cy="54" r="13" fill="#58a6ff"/>
 <text x="54" y="59" font-family="-apple-system, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="700" text-anchor="middle" fill="#0d1117">1</text>
 <text x="76" y="59" font-family="-apple-system, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="700" text-anchor="start" fill="#e6edf3">Requirements</text>
-<text x="42" y="92" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="10" font-weight="600" text-anchor="start" fill="#9198a1">WHAT I DO</text>
-<circle cx="46" cy="108.5" r="2.2" fill="#6e7681"/>
-<text x="56" y="112" font-family="-apple-system, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" font-weight="400" text-anchor="start" fill="#e6edf3">Use-case workshops</text>
-<circle cx="46" cy="130.5" r="2.2" fill="#6e7681"/>
-<text x="56" y="134" font-family="-apple-system, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" font-weight="400" text-anchor="start" fill="#e6edf3">Data and risk audit</text>
-<circle cx="46" cy="152.5" r="2.2" fill="#6e7681"/>
-<text x="56" y="156" font-family="-apple-system, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" font-weight="400" text-anchor="start" fill="#e6edf3">Success metrics</text>
-<line x1="42" y1="192" x2="182" y2="192" stroke="#30363d" stroke-width="1"/>
-<text x="42" y="216" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="10" font-weight="600" text-anchor="start" fill="#9198a1">YOU GET</text>
-<text x="42" y="238" font-family="-apple-system, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="600" text-anchor="start" fill="#e6edf3">Requirements and</text>
-<text x="42" y="256" font-family="-apple-system, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="600" text-anchor="start" fill="#e6edf3">acceptance criteria</text>
-<text x="42" y="306" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.5" font-weight="400" text-anchor="start" fill="#58a6ff">see sindri</text>
+<text x="42" y="90" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="10" font-weight="600" text-anchor="start" fill="#9198a1">WHAT I DO</text>
+<circle cx="46" cy="106.5" r="2.2" fill="#6e7681"/>
+<text x="56" y="110" font-family="-apple-system, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" font-weight="400" text-anchor="start" fill="#e6edf3">Use-case workshops</text>
+<circle cx="46" cy="126.5" r="2.2" fill="#6e7681"/>
+<text x="56" y="130" font-family="-apple-system, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" font-weight="400" text-anchor="start" fill="#e6edf3">Data and risk audit</text>
+<circle cx="46" cy="146.5" r="2.2" fill="#6e7681"/>
+<text x="56" y="150" font-family="-apple-system, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" font-weight="400" text-anchor="start" fill="#e6edf3">Success criteria</text>
+<circle cx="46" cy="166.5" r="2.2" fill="#6e7681"/>
+<text x="56" y="170" font-family="-apple-system, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" font-weight="400" text-anchor="start" fill="#e6edf3">Named owners</text>
+<rect x="36" y="202" width="152" height="148" rx="8" fill="#0d2a4a" stroke="#58a6ff" stroke-width="1.25"/>
+<text x="46" y="224" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.5" font-weight="700" text-anchor="start" fill="#58a6ff">MEHRWERT</text>
+<text x="46" y="246" font-family="-apple-system, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="700" text-anchor="start" fill="#e6edf3">Success criteria</text>
+<text x="46" y="263" font-family="-apple-system, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="700" text-anchor="start" fill="#e6edf3">agreed up front</text>
+<text x="46" y="284.0" font-family="-apple-system, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="10.5" font-weight="400" text-anchor="start" fill="#9198a1">A measurable "good</text>
+<text x="46" y="298.5" font-family="-apple-system, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="10.5" font-weight="400" text-anchor="start" fill="#9198a1">enough" and named</text>
+<text x="46" y="313.0" font-family="-apple-system, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="10.5" font-weight="400" text-anchor="start" fill="#9198a1">owners, fixed before</text>
+<text x="46" y="327.5" font-family="-apple-system, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="10.5" font-weight="400" text-anchor="start" fill="#9198a1">any code.</text>
 <line x1="198" y1="54" x2="215" y2="54" stroke="#6e7681" stroke-width="1.5" marker-end="url(#a)"/>
-<rect x="217" y="24" width="168" height="300" rx="10" fill="#151b23" stroke="#30363d" stroke-width="1.25"/>
+<rect x="217" y="24" width="168" height="338" rx="10" fill="#151b23" stroke="#30363d" stroke-width="1.25"/>
 <circle cx="243" cy="54" r="13" fill="#58a6ff"/>
 <text x="243" y="59" font-family="-apple-system, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="700" text-anchor="middle" fill="#0d1117">2</text>
 <text x="265" y="59" font-family="-apple-system, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="700" text-anchor="start" fill="#e6edf3">Planning</text>
-<text x="231" y="92" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="10" font-weight="600" text-anchor="start" fill="#9198a1">WHAT I DO</text>
-<circle cx="235" cy="108.5" r="2.2" fill="#6e7681"/>
-<text x="245" y="112" font-family="-apple-system, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" font-weight="400" text-anchor="start" fill="#e6edf3">Architecture options</text>
-<circle cx="235" cy="130.5" r="2.2" fill="#6e7681"/>
-<text x="245" y="134" font-family="-apple-system, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" font-weight="400" text-anchor="start" fill="#e6edf3">Build vs. buy</text>
-<circle cx="235" cy="152.5" r="2.2" fill="#6e7681"/>
-<text x="245" y="156" font-family="-apple-system, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" font-weight="400" text-anchor="start" fill="#e6edf3">Decision records (ADRs)</text>
-<line x1="231" y1="192" x2="371" y2="192" stroke="#30363d" stroke-width="1"/>
-<text x="231" y="216" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="10" font-weight="600" text-anchor="start" fill="#9198a1">YOU GET</text>
-<text x="231" y="238" font-family="-apple-system, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="600" text-anchor="start" fill="#e6edf3">Architecture and</text>
-<text x="231" y="256" font-family="-apple-system, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="600" text-anchor="start" fill="#e6edf3">roadmap</text>
-<text x="231" y="306" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.5" font-weight="400" text-anchor="start" fill="#58a6ff">see sindri</text>
+<text x="231" y="90" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="10" font-weight="600" text-anchor="start" fill="#9198a1">WHAT I DO</text>
+<circle cx="235" cy="106.5" r="2.2" fill="#6e7681"/>
+<text x="245" y="110" font-family="-apple-system, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" font-weight="400" text-anchor="start" fill="#e6edf3">Architecture options</text>
+<circle cx="235" cy="126.5" r="2.2" fill="#6e7681"/>
+<text x="245" y="130" font-family="-apple-system, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" font-weight="400" text-anchor="start" fill="#e6edf3">Build vs. buy</text>
+<circle cx="235" cy="146.5" r="2.2" fill="#6e7681"/>
+<text x="245" y="150" font-family="-apple-system, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" font-weight="400" text-anchor="start" fill="#e6edf3">Cost and risk model</text>
+<circle cx="235" cy="166.5" r="2.2" fill="#6e7681"/>
+<text x="245" y="170" font-family="-apple-system, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" font-weight="400" text-anchor="start" fill="#e6edf3">Decision records</text>
+<rect x="225" y="202" width="152" height="148" rx="8" fill="#0d2a4a" stroke="#58a6ff" stroke-width="1.25"/>
+<text x="235" y="224" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.5" font-weight="700" text-anchor="start" fill="#58a6ff">MEHRWERT</text>
+<text x="235" y="246" font-family="-apple-system, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="700" text-anchor="start" fill="#e6edf3">Costs and risks</text>
+<text x="235" y="263" font-family="-apple-system, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="700" text-anchor="start" fill="#e6edf3">known up front</text>
+<text x="235" y="284.0" font-family="-apple-system, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="10.5" font-weight="400" text-anchor="start" fill="#9198a1">Run costs and the cost</text>
+<text x="235" y="298.5" font-family="-apple-system, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="10.5" font-weight="400" text-anchor="start" fill="#9198a1">of a wrong answer are</text>
+<text x="235" y="313.0" font-family="-apple-system, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="10.5" font-weight="400" text-anchor="start" fill="#9198a1">quantified before</text>
+<text x="235" y="327.5" font-family="-apple-system, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="10.5" font-weight="400" text-anchor="start" fill="#9198a1">building.</text>
 <line x1="387" y1="54" x2="404" y2="54" stroke="#6e7681" stroke-width="1.5" marker-end="url(#a)"/>
-<rect x="406" y="24" width="168" height="300" rx="10" fill="#151b23" stroke="#30363d" stroke-width="1.25"/>
+<rect x="406" y="24" width="168" height="338" rx="10" fill="#151b23" stroke="#30363d" stroke-width="1.25"/>
 <circle cx="432" cy="54" r="13" fill="#58a6ff"/>
 <text x="432" y="59" font-family="-apple-system, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="700" text-anchor="middle" fill="#0d1117">3</text>
 <text x="454" y="59" font-family="-apple-system, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="700" text-anchor="start" fill="#e6edf3">Implementation</text>
-<text x="420" y="92" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="10" font-weight="600" text-anchor="start" fill="#9198a1">WHAT I DO</text>
-<circle cx="424" cy="108.5" r="2.2" fill="#6e7681"/>
-<text x="434" y="112" font-family="-apple-system, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" font-weight="400" text-anchor="start" fill="#e6edf3">Custom pipelines</text>
-<circle cx="424" cy="130.5" r="2.2" fill="#6e7681"/>
-<text x="434" y="134" font-family="-apple-system, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" font-weight="400" text-anchor="start" fill="#e6edf3">Agents and interfaces</text>
-<circle cx="424" cy="152.5" r="2.2" fill="#6e7681"/>
-<text x="434" y="156" font-family="-apple-system, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" font-weight="400" text-anchor="start" fill="#e6edf3">Tests and evaluation</text>
-<line x1="420" y1="192" x2="560" y2="192" stroke="#30363d" stroke-width="1"/>
-<text x="420" y="216" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="10" font-weight="600" text-anchor="start" fill="#9198a1">YOU GET</text>
-<text x="420" y="238" font-family="-apple-system, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="600" text-anchor="start" fill="#e6edf3">Tested prototype</text>
-<text x="420" y="306" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.5" font-weight="400" text-anchor="start" fill="#58a6ff">see agentic-rag-lab</text>
+<text x="420" y="90" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="10" font-weight="600" text-anchor="start" fill="#9198a1">WHAT I DO</text>
+<circle cx="424" cy="106.5" r="2.2" fill="#6e7681"/>
+<text x="434" y="110" font-family="-apple-system, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" font-weight="400" text-anchor="start" fill="#e6edf3">Custom pipelines</text>
+<circle cx="424" cy="126.5" r="2.2" fill="#6e7681"/>
+<text x="434" y="130" font-family="-apple-system, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" font-weight="400" text-anchor="start" fill="#e6edf3">Agents, guardrails</text>
+<circle cx="424" cy="146.5" r="2.2" fill="#6e7681"/>
+<text x="434" y="150" font-family="-apple-system, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" font-weight="400" text-anchor="start" fill="#e6edf3">Independent check</text>
+<circle cx="424" cy="166.5" r="2.2" fill="#6e7681"/>
+<text x="434" y="170" font-family="-apple-system, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" font-weight="400" text-anchor="start" fill="#e6edf3">Tests, golden set</text>
+<rect x="414" y="202" width="152" height="148" rx="8" fill="#0d2a4a" stroke="#58a6ff" stroke-width="1.25"/>
+<text x="424" y="224" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.5" font-weight="700" text-anchor="start" fill="#58a6ff">MEHRWERT</text>
+<text x="424" y="246" font-family="-apple-system, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="700" text-anchor="start" fill="#e6edf3">Every answer</text>
+<text x="424" y="263" font-family="-apple-system, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="700" text-anchor="start" fill="#e6edf3">backed by a source</text>
+<text x="424" y="284.0" font-family="-apple-system, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="10.5" font-weight="400" text-anchor="start" fill="#9198a1">Unsupported answers are</text>
+<text x="424" y="298.5" font-family="-apple-system, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="10.5" font-weight="400" text-anchor="start" fill="#9198a1">caught or refused,</text>
+<text x="424" y="313.0" font-family="-apple-system, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="10.5" font-weight="400" text-anchor="start" fill="#9198a1">never shown.</text>
 <line x1="576" y1="54" x2="593" y2="54" stroke="#6e7681" stroke-width="1.5" marker-end="url(#a)"/>
-<rect x="595" y="24" width="168" height="300" rx="10" fill="#151b23" stroke="#30363d" stroke-width="1.25"/>
+<rect x="595" y="24" width="168" height="338" rx="10" fill="#151b23" stroke="#30363d" stroke-width="1.25"/>
 <circle cx="621" cy="54" r="13" fill="#58a6ff"/>
 <text x="621" y="59" font-family="-apple-system, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="700" text-anchor="middle" fill="#0d1117">4</text>
 <text x="643" y="59" font-family="-apple-system, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="700" text-anchor="start" fill="#e6edf3">Setup</text>
-<text x="609" y="92" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="10" font-weight="600" text-anchor="start" fill="#9198a1">WHAT I DO</text>
-<circle cx="613" cy="108.5" r="2.2" fill="#6e7681"/>
-<text x="623" y="112" font-family="-apple-system, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" font-weight="400" text-anchor="start" fill="#e6edf3">Hardware / GPU sizing</text>
-<circle cx="613" cy="130.5" r="2.2" fill="#6e7681"/>
-<text x="623" y="134" font-family="-apple-system, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" font-weight="400" text-anchor="start" fill="#e6edf3">Containers, CI/CD</text>
-<circle cx="613" cy="152.5" r="2.2" fill="#6e7681"/>
-<text x="623" y="156" font-family="-apple-system, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" font-weight="400" text-anchor="start" fill="#e6edf3">Access and isolation</text>
-<line x1="609" y1="192" x2="749" y2="192" stroke="#30363d" stroke-width="1"/>
-<text x="609" y="216" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="10" font-weight="600" text-anchor="start" fill="#9198a1">YOU GET</text>
-<text x="609" y="238" font-family="-apple-system, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="600" text-anchor="start" fill="#e6edf3">Reproducible</text>
-<text x="609" y="256" font-family="-apple-system, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="600" text-anchor="start" fill="#e6edf3">installation</text>
-<text x="609" y="306" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.5" font-weight="400" text-anchor="start" fill="#58a6ff">see rag-lab</text>
+<text x="609" y="90" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="10" font-weight="600" text-anchor="start" fill="#9198a1">WHAT I DO</text>
+<circle cx="613" cy="106.5" r="2.2" fill="#6e7681"/>
+<text x="623" y="110" font-family="-apple-system, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" font-weight="400" text-anchor="start" fill="#e6edf3">Hardware / GPU sizing</text>
+<circle cx="613" cy="126.5" r="2.2" fill="#6e7681"/>
+<text x="623" y="130" font-family="-apple-system, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" font-weight="400" text-anchor="start" fill="#e6edf3">Containers, CI/CD</text>
+<circle cx="613" cy="146.5" r="2.2" fill="#6e7681"/>
+<text x="623" y="150" font-family="-apple-system, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" font-weight="400" text-anchor="start" fill="#e6edf3">Access and isolation</text>
+<circle cx="613" cy="166.5" r="2.2" fill="#6e7681"/>
+<text x="623" y="170" font-family="-apple-system, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" font-weight="400" text-anchor="start" fill="#e6edf3">Reproducible install</text>
+<rect x="603" y="202" width="152" height="148" rx="8" fill="#0d2a4a" stroke="#58a6ff" stroke-width="1.25"/>
+<text x="613" y="224" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.5" font-weight="700" text-anchor="start" fill="#58a6ff">MEHRWERT</text>
+<text x="613" y="246" font-family="-apple-system, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="700" text-anchor="start" fill="#e6edf3">Your data stays</text>
+<text x="613" y="263" font-family="-apple-system, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="700" text-anchor="start" fill="#e6edf3">in your house</text>
+<text x="613" y="284.0" font-family="-apple-system, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="10.5" font-weight="400" text-anchor="start" fill="#9198a1">Role-based access, no</text>
+<text x="613" y="298.5" font-family="-apple-system, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="10.5" font-weight="400" text-anchor="start" fill="#9198a1">cloud dependency,</text>
+<text x="613" y="313.0" font-family="-apple-system, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="10.5" font-weight="400" text-anchor="start" fill="#9198a1">rebuilt with one</text>
+<text x="613" y="327.5" font-family="-apple-system, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="10.5" font-weight="400" text-anchor="start" fill="#9198a1">command.</text>
 <line x1="765" y1="54" x2="782" y2="54" stroke="#6e7681" stroke-width="1.5" marker-end="url(#a)"/>
-<rect x="784" y="24" width="168" height="300" rx="10" fill="#151b23" stroke="#30363d" stroke-width="1.25"/>
+<rect x="784" y="24" width="168" height="338" rx="10" fill="#151b23" stroke="#30363d" stroke-width="1.25"/>
 <circle cx="810" cy="54" r="13" fill="#58a6ff"/>
 <text x="810" y="59" font-family="-apple-system, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="700" text-anchor="middle" fill="#0d1117">5</text>
 <text x="832" y="59" font-family="-apple-system, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="700" text-anchor="start" fill="#e6edf3">Rollout</text>
-<text x="798" y="92" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="10" font-weight="600" text-anchor="start" fill="#9198a1">WHAT I DO</text>
-<circle cx="802" cy="108.5" r="2.2" fill="#6e7681"/>
-<text x="812" y="112" font-family="-apple-system, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" font-weight="400" text-anchor="start" fill="#e6edf3">Evaluation on your data</text>
-<circle cx="802" cy="130.5" r="2.2" fill="#6e7681"/>
-<text x="812" y="134" font-family="-apple-system, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" font-weight="400" text-anchor="start" fill="#e6edf3">Integration, handover</text>
-<circle cx="802" cy="152.5" r="2.2" fill="#6e7681"/>
-<text x="812" y="156" font-family="-apple-system, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" font-weight="400" text-anchor="start" fill="#e6edf3">Runbooks, training</text>
-<line x1="798" y1="192" x2="938" y2="192" stroke="#30363d" stroke-width="1"/>
-<text x="798" y="216" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="10" font-weight="600" text-anchor="start" fill="#9198a1">YOU GET</text>
-<text x="798" y="238" font-family="-apple-system, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="600" text-anchor="start" fill="#e6edf3">Running, documented</text>
-<text x="798" y="256" font-family="-apple-system, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="600" text-anchor="start" fill="#e6edf3">system</text>
-<text x="798" y="306" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.5" font-weight="400" text-anchor="start" fill="#58a6ff">see agentic-rag-lab</text>
-<polyline points="868,327 868,350 112,350 112,329" fill="none" stroke="#6e7681" stroke-width="1.5" stroke-dasharray="5 4" marker-end="url(#a)"/>
-<text x="490.0" y="343" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.5" font-weight="400" text-anchor="middle" fill="#9198a1">feedback, next iteration</text>
-<rect x="28" y="376" width="924" height="40" rx="8" fill="#1c232c" stroke="#30363d" stroke-width="1.25"/>
-<text x="42" y="401" font-family="-apple-system, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="600" text-anchor="start" fill="#e6edf3">Throughout</text>
-<text x="138" y="401" font-family="-apple-system, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="12" font-weight="400" text-anchor="start" fill="#9198a1">custom-built for your data and your hardware · local-first · measured · documented · tested</text>
+<text x="798" y="90" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="10" font-weight="600" text-anchor="start" fill="#9198a1">WHAT I DO</text>
+<circle cx="802" cy="106.5" r="2.2" fill="#6e7681"/>
+<text x="812" y="110" font-family="-apple-system, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" font-weight="400" text-anchor="start" fill="#e6edf3">Evaluation on your data</text>
+<circle cx="802" cy="126.5" r="2.2" fill="#6e7681"/>
+<text x="812" y="130" font-family="-apple-system, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" font-weight="400" text-anchor="start" fill="#e6edf3">Integration, handover</text>
+<circle cx="802" cy="146.5" r="2.2" fill="#6e7681"/>
+<text x="812" y="150" font-family="-apple-system, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" font-weight="400" text-anchor="start" fill="#e6edf3">Runbooks, training</text>
+<circle cx="802" cy="166.5" r="2.2" fill="#6e7681"/>
+<text x="812" y="170" font-family="-apple-system, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" font-weight="400" text-anchor="start" fill="#e6edf3">Monitoring, feedback</text>
+<rect x="792" y="202" width="152" height="148" rx="8" fill="#0d2a4a" stroke="#58a6ff" stroke-width="1.25"/>
+<text x="802" y="224" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.5" font-weight="700" text-anchor="start" fill="#58a6ff">MEHRWERT</text>
+<text x="802" y="246" font-family="-apple-system, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="700" text-anchor="start" fill="#e6edf3">Quality stays</text>
+<text x="802" y="263" font-family="-apple-system, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="700" text-anchor="start" fill="#e6edf3">visible</text>
+<text x="802" y="284.0" font-family="-apple-system, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="10.5" font-weight="400" text-anchor="start" fill="#9198a1">Measured from day 1, so</text>
+<text x="802" y="298.5" font-family="-apple-system, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="10.5" font-weight="400" text-anchor="start" fill="#9198a1">your team can run and</text>
+<text x="802" y="313.0" font-family="-apple-system, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="10.5" font-weight="400" text-anchor="start" fill="#9198a1">improve it.</text>
+<polyline points="868,365 868,388 112,388 112,367" fill="none" stroke="#6e7681" stroke-width="1.5" stroke-dasharray="5 4" marker-end="url(#a)"/>
+<text x="490.0" y="381" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.5" font-weight="400" text-anchor="middle" fill="#9198a1">feedback, next iteration</text>
+<rect x="28" y="414" width="924" height="40" rx="8" fill="#1c232c" stroke="#30363d" stroke-width="1.25"/>
+<text x="42" y="439" font-family="-apple-system, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="600" text-anchor="start" fill="#e6edf3">Throughout</text>
+<text x="138" y="439" font-family="-apple-system, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="12" font-weight="400" text-anchor="start" fill="#9198a1">built to be operated, not just demonstrated · custom-built for your data and hardware · local-first · measured</text>
 </svg>
