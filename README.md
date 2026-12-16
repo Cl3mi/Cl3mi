@@ -1,40 +1,45 @@
-# Hi, I'm Clemens Huber
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
+  <img alt="Clemens Huber, AI infrastructure and RAG engineer" src="assets/banner-light.svg" width="100%">
+</picture>
 
-**I build AI prototypes for companies: RAG pipelines and AI infrastructure that run on your own hardware.**
+I build AI prototypes for companies, on their own hardware. Before that I was a full-stack web developer, which is why the prototypes come with tests, CI and deployment instead of a notebook.
 
-Former full-stack web developer, now focused on getting AI from idea to a working, measured prototype.
-Available for AI prototype projects: [huber-clemens@proton.me](mailto:huber-clemens@proton.me)
+**Available for AI prototype projects:** [huber-clemens@proton.me](mailto:huber-clemens@proton.me)
 
-## What I do
+## How I build an on-prem RAG system
 
-- **RAG pipelines.** Hybrid retrieval, reranking, agents and an evaluation harness, so quality is measured instead of guessed.
-  → [`rag-arena`](https://github.com/Cl3mi/rag-arena), [`agentic-rag-lab`](https://github.com/Cl3mi/agentic-rag-lab)
-- **AI infrastructure.** Local and offline LLM stacks, GPU serving, isolated multi-user setups, data that stays on-premise.
-  → [`rag-lab`](https://github.com/Cl3mi/rag-lab), [`huginn`](https://github.com/Cl3mi/huginn)
-- **From prototype to production.** Tests, CI, architecture decision records and cloud delivery.
-  → [`labyrinth`](https://github.com/Cl3mi/labyrinth), [`sindri`](https://github.com/Cl3mi/sindri)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/architecture-dark.svg">
+  <img alt="Reference architecture: sources are parsed, embedded and indexed; retrieval uses fusion and reranking; an agent generates a draft; a reflector accepts it, sends the query back to retrieval up to three times, or refuses; an evaluation stage scores answers and tunes ingestion and retrieval." src="assets/architecture-light.svg" width="100%">
+</picture>
 
-## Featured projects
+Three mechanisms matter more than the model: a **reflector** that retries retrieval or refuses instead of guessing, an **evaluation loop** that tunes chunking, `k` and reranking against measured scores, and **access rules** applied at retrieval time. Each stage is tagged with the repository where I built it.
 
-| Project | Problem | What I built |
+| Stage | What it does | Repository |
 |---|---|---|
-| [**rag-arena**](https://github.com/Cl3mi/rag-arena) | "Add RAG to the website" hides many decisions, and failures are hard to tell apart | Three complete RAG pipelines over the same corpus, compared on retrieval and answer quality, with hallucinations and retrieval misses classified |
-| [**agentic-rag-lab**](https://github.com/Cl3mi/agentic-rag-lab) | Companies need answers across PDFs, tables, mail and chat without sending data to the cloud | A local, agent-orchestrated RAG system: LangGraph agents, hybrid retrieval, role-based access, and a reflector that refuses instead of guessing. Evaluated on 61 questions in eight configurations |
-| [**rag-lab**](https://github.com/Cl3mi/rag-lab) | Ten students need working RAG setups on a single GPU server | One server with ten isolated n8n accounts behind a LiteLLM gateway, with Ollama embeddings, pgvector and Docling, provisioned and checked by scripts |
-| [**huginn**](https://github.com/Cl3mi/huginn) | You need to understand a document collection you cannot read | An offline, eight-phase pipeline that extracts structure, metadata and retrieval insights, on CPU or GPU |
-| [**labyrinth**](https://github.com/Cl3mi/labyrinth) | A multi-module team project had to be shipped and operated like a real service | A Java multiplayer game (Spring Boot server, WebSocket) with CI, CodeQL, secret scanning and infrastructure as code |
-| [**sindri**](https://github.com/Cl3mi/sindri) | Inspection sheets for engineering drawings are made by hand | An offline pipeline where a local vision-language model finds inspection characteristics, places balloons and exports Excel and PDF after human review. Tuned for precision over recall, with documented decisions and experiments |
+| Evaluate | Retrieval and answer quality, hallucinations separated from retrieval misses | [rag-arena](https://github.com/Cl3mi/rag-arena) |
+| Retrieve, agents, reflector | Hybrid retrieval, role-based access, LangGraph agents | [agentic-rag-lab](https://github.com/Cl3mi/agentic-rag-lab) |
+| Serve | LiteLLM gateway, Ollama, one GPU server for ten isolated accounts | [rag-lab](https://github.com/Cl3mi/rag-lab) |
+| Ingest | Offline, eight-phase analysis of document collections | [huginn](https://github.com/Cl3mi/huginn) |
+| Vision | Local vision-language model with human review for engineering drawings | [sindri](https://github.com/Cl3mi/sindri) |
+| Deliver | CI, CodeQL, secret scanning, cloud delivery | [labyrinth](https://github.com/Cl3mi/labyrinth) |
+
+## Evidence
+
+| Repository | What you can check |
+|---|---|
+| [sindri](https://github.com/Cl3mi/sindri) | 1,190+ commits, 15 architecture decision records, an experiment log with control runs |
+| [rag-arena](https://github.com/Cl3mi/rag-arena) | 77 unit tests, type checking and CI |
+| [agentic-rag-lab](https://github.com/Cl3mi/agentic-rag-lab) | 61 evaluation questions across 8 pipeline configurations, CI |
+| [rag-lab](https://github.com/Cl3mi/rag-lab) | Full test suite in CI, 10 isolated accounts on one GPU |
+| [labyrinth](https://github.com/Cl3mi/labyrinth) | Team project with CI, CodeQL, gitleaks and Trivy |
 
 ## Research
 
 **Cyber Security Training 2.0: from theoretical learning to practical experience.**
-Peer-reviewed at NWISEd 2025 ([CEUR Vol. 4076](https://ceur-ws.org/Vol-4076/short7.pdf)), with a 28-participant study.
-The training platform is open source: [`hackshop`](https://github.com/Cl3mi/hackshop).
+Peer-reviewed at NWISEd 2025 ([CEUR Vol. 4076](https://ceur-ws.org/Vol-4076/short7.pdf)), with a 28-participant study. The training platform is open source: [hackshop](https://github.com/Cl3mi/hackshop).
 
 ## Stack
 
-Python · TypeScript · Java · SvelteKit · LangGraph · Ollama · LiteLLM · n8n · PostgreSQL / pgvector · Docker · GitHub Actions
-
-## Contact
-
-[huber-clemens@proton.me](mailto:huber-clemens@proton.me)
+Python · TypeScript · Java · LangGraph · Ollama · vLLM · LiteLLM · n8n · PostgreSQL / pgvector · FAISS · SvelteKit · React · Docker · GitHub Actions
