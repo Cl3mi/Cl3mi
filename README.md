@@ -3,11 +3,20 @@
   <img alt="Clemens Huber, AI infrastructure and RAG engineer" src="assets/banner-light.svg" width="100%">
 </picture>
 
-I build AI prototypes for companies, on their own hardware. Before that I was a full-stack web developer, which is why the prototypes come with tests, CI and deployment instead of a notebook.
+I build individually programmed AI solutions for companies, from the first requirements workshop to a running system on their own hardware. Before that I was a full-stack web developer, which is why the prototypes come with tests, CI and deployment instead of a notebook.
 
 **Available for AI prototype projects:** [huber-clemens@proton.me](mailto:huber-clemens@proton.me)
 
-## How I build an on-prem RAG system
+## How a project runs
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/lifecycle-dark.svg">
+  <img alt="Five project steps for an individually programmed AI solution: requirements, planning, implementation, setup and rollout. Each step lists what I do and what the client receives, and a feedback arrow leads from rollout back to requirements for the next iteration." src="assets/lifecycle-light.svg" width="100%">
+</picture>
+
+Five steps, each ending in a concrete deliverable. I support every step, whether as one project or individually. The `see` tags point to a repository where that kind of work is visible.
+
+## What gets built
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/architecture-dark.svg">
@@ -24,16 +33,6 @@ Three mechanisms matter more than the model: a **reflector** that retries retrie
 | Ingest | Offline, eight-phase analysis of document collections | [huginn](https://github.com/Cl3mi/huginn) |
 | Vision | Local vision-language model with human review for engineering drawings | [sindri](https://github.com/Cl3mi/sindri) |
 | Deliver | CI, CodeQL, secret scanning, cloud delivery | [labyrinth](https://github.com/Cl3mi/labyrinth) |
-
-## Evidence
-
-| Repository | What you can check |
-|---|---|
-| [sindri](https://github.com/Cl3mi/sindri) | 1,190+ commits, 15 architecture decision records, an experiment log with control runs |
-| [rag-arena](https://github.com/Cl3mi/rag-arena) | 77 unit tests, type checking and CI |
-| [agentic-rag-lab](https://github.com/Cl3mi/agentic-rag-lab) | 61 evaluation questions across 8 pipeline configurations, CI |
-| [rag-lab](https://github.com/Cl3mi/rag-lab) | Full test suite in CI, 10 isolated accounts on one GPU |
-| [labyrinth](https://github.com/Cl3mi/labyrinth) | Team project with CI, CodeQL, gitleaks and Trivy |
 
 ## Research
 
