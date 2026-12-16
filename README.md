@@ -11,10 +11,10 @@ Most AI projects end as a demo that nobody measures or maintains. I build indivi
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/lifecycle-dark.svg">
-  <img alt="Five project steps for an individually programmed AI solution: requirements, planning, implementation, setup and rollout. Each step lists what I do and the business value (Mehrwert) the client gets, and a feedback arrow leads from rollout back to requirements for the next iteration." src="assets/lifecycle-light.svg" width="100%">
+  <img alt="Five project steps for an individually programmed AI solution: requirements, planning, implementation, setup and rollout. Each step lists what I do and the business value the client gets, and a feedback arrow leads from rollout back to requirements for the next iteration." src="assets/lifecycle-light.svg" width="100%">
 </picture>
 
-Five steps, each ending in a concrete *Mehrwert* (business value). I support every step, whether as one project or individually.
+Five steps, each ending in a concrete business value. I support every step, whether as one project or individually.
 
 ## What a reliable AI system looks like
 
@@ -34,12 +34,12 @@ The model is one block of many. What makes a system dependable is everything aro
 
 | Repository | Focus |
 |---|---|
-| [rag-arena](https://github.com/Cl3mi/rag-arena) | Measuring retrieval and answer quality across three pipelines |
-| [agentic-rag-lab](https://github.com/Cl3mi/agentic-rag-lab) | Source-backed answers with access control; refuses instead of guessing |
-| [rag-lab](https://github.com/Cl3mi/rag-lab) | Reproducible on-prem setup: one GPU server for ten isolated accounts |
 | [huginn](https://github.com/Cl3mi/huginn) | Offline analysis of document collections |
 | [sindri](https://github.com/Cl3mi/sindri) | Offline drawing analysis with a quality gate and human review |
 | [labyrinth](https://github.com/Cl3mi/labyrinth) | Tests, CI and security scanning in a team project |
+| [rag-arena](https://github.com/Cl3mi/rag-arena) | Measuring retrieval and answer quality across three pipelines |
+| [agentic-rag-lab](https://github.com/Cl3mi/agentic-rag-lab) | Source-backed answers with access control; refuses instead of guessing |
+| [rag-lab](https://github.com/Cl3mi/rag-lab) | Reproducible on-prem setup: one GPU server for ten isolated accounts |
 
 ## Research
 
